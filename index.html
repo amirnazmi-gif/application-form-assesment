@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Allianz Shield Plus - Expatriate & Visa Application Form</title>
+     <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+<div class="container">
+    <div class="header-logo">
+        <i><img src="assets/images (1).png" alt="Logo" class="logo"></i>
+        <h1>Shield Plus</h1>
+        <p>Comprehensive Personal Accident Application (Foreign Nationals / Visa Processing)</p>
+    </div>
+
+    <form action="#" method="POST">
+        
+        <!-- 1. Coverage / Plan Section -->
+        <div class="section-title">1. Coverage Plan Selection</div>
+        <div class="form-group">
+            <label>Select Principal Sum Assured *</label>
+            <div class="card-selector">
+                <input type="radio" id="plan5" name="plan_selection" value="Plan 5" required>
+                <label for="plan5">Plan 5<br>RM 360,000</label>
+                
+                <input type="radio" id="plan6" name="plan_selection" value="Plan 6">
+                <label for="plan6">Plan 6<br>RM 600,000</label>
+                
+                <input type="radio" id="plan7" name="plan_selection" value="Plan 7">
+                <label for="plan7">Plan 7<br>RM 900,000</label>
+            </div>
+        </div>
+
+        <div class="form-group" style="margin-top: 25px;">
+            <label>Optional Benefits - Tick to add:</label>
+            <div class="checkbox-item">
+                <input type="checkbox" id="opt_weekly" name="optional_benefits" value="Weekly Benefit">
+                <label for="opt_weekly">Weekly Benefit</label>
+            </div>
+            <div class="checkbox-item">
+                <input type="checkbox" id="opt_double_indemnity" name="optional_benefits" value="Double Indemnity Public Transport">
+                <label for="opt_double_indemnity">Double Indemnity for Heavy Vehicle Accident</label>
+            </div>
+            <div class="checkbox-item">
+                <input type="checkbox" id="opt_medical_assist" name="optional_benefits" value="Medical Assistance">
+                <label for="opt_medical_assist">24-Hour International & Domestic Medical Assistance</label>
+            </div>
+        </div>
+
+        <!-- 2. Applicant Information -->
+        <div class="section-title">2. Applicant Information</div>
+        <div class="form-group">
+            <label for="fullname">Full Name (Exactly as per Passport) <span class="asterisk">*</span></label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="flex-group">
+            <div class="form-group">
+                <label for="id_type">Identification Type <span class="asterisk">*</span></label>
+                <select id="id_type" name="id_type" required>
+                    <option value="" disabled selected>Select Document Type</option>
+                    <option value="Passport">International Passport</option>
+                    <option value="UNHCR">UNHCR Refugee Card</option>
+                    <option value="iKad">i-Kad (Foreign Worker/Student)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="id_number">Document / Passport Number <span class="asterisk">*</span></label>
+                <input type="text" id="id_number" name="id_number" placeholder="Enter ID number" required>
+            </div>
+        </div>
+
+        <div class="flex-group">
+            <div class="form-group">
+                <label for="nationality">Nationality <span class="asterisk">*</span></label>
+                <input type="text" id="nationality" name="nationality" placeholder="e.g. Indonesian, Expatriate" required>
+            </div>
+            <div class="form-group">
+                <label for="dob">Date of Birth <span class="asterisk">*</span></label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+        </div>
+
+        <div class="flex-group">
+            <div class="form-group">
+                <label>Gender <span class="asterisk">*</span></label>
+                <select id="gender" name="gender" required>
+                    <option value="" disabled selected>Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="occupation">Exact Occupation / Job Title <span class="asterisk">*</span></label>
+                <input type="text" id="occupation" name="occupation" placeholder="e.g. N/A if dont work" required>
+            </div>
+        </div>
+        
+        <div class="alert-box">
+            <strong>Important Occupation Notice:</strong> As per Allianz classification, certain high-risk occupations (e.g., commercial divers, underground miners, professional sportspeople) are categorised as <em>Excluded Occupations (Pekerjaan yang dikecualikan)</em>. Your application is subject to underwriting review.
+        </div>
+
+        <!-- 3. Contact Information -->
+        <div class="section-title">3. Contact & Address Details</div>
+        <div class="form-group">
+            <label for="phone">Mobile Contact Number (Malaysia or Home Country) <span class="asterisk">*</span></label>
+            <div class="phone-input">
+                <select id="country_code" name="country_code" required>
+                    <option value="+60">+60 (Malaysia)</option>
+                    <option value="+62">+62 (Indonesia)</option>
+                    <option value="+65">+65 (Singapore)</option>
+                    <option value="+44">+44 (UK)</option>
+                    <option value="+1">+1 (USA/Canada)</option>
+                    <option value="other">Other (Please specify in number)</option>
+                </select>
+                <input type="text" id="phone" name="phone" placeholder="Mobile Number (e.g. 123456789)" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address (For Policy Issuance) <span class="asterisk">*</span></label>
+            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="address">Residential Address in Malaysia <span class="asterisk">*</span></label>
+            <textarea id="address" name="address" rows="3" placeholder="Enter your full mailing address in Malaysia" required></textarea>
+        </div>
+
+        <!-- 4. Payment Section -->
+        <div class="section-title">4. Premium Payment Method</div>
+        <div class="form-group">
+            <label for="payment_method">Select Payment Gateway <span class="asterisk">*</span></label>
+            <select id="payment_method" name="payment_method" required>
+                <option value="" disabled selected>Select Preferred Method</option>
+                <option value="Credit_Card">Credit / Debit Card (Visa/Mastercard)</option>
+                <option value="FPX">FPX / Online Banking (Malaysian Banks)</option>
+            </select>
+        </div>
+
+        <!-- 5. Declaration & Consent -->
+        <div class="section-title">5. Applicant Declaration</div>
+        <div class="checkbox-item">
+            <input type="checkbox" id="declaration1" name="declaration1" required>
+            <label for="declaration1">
+                <strong>Accuracy of Information:</strong> I declare that all particulars stated above are true and complete. I understand that misrepresentation may void the policy. *
+            </label>
+        </div>
+        <div class="checkbox-item">
+            <input type="checkbox" id="declaration2" name="declaration2" required>
+            <label for="declaration2">
+                <strong>Occupation Declaration:</strong> I confirm that my occupation does not fall under the <em>Excluded Occupations</em> list (e.g., military, law enforcement, offshore worker). *
+            </label>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Application for Review</button>
+
+    </form>
+</div>
+
+</body>
+</html>
